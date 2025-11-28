@@ -1,0 +1,66 @@
+name: salesnt
+description: Sistema de ventas e inventario
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  sqflite: ^2.3.3
+  path: ^1.9.0
+  xml: ^6.3.0
+  file_picker: ^10.3.3
+  crypto: ^3.0.3
+  excel: ^4.0.6
+  intl: ^0.20.2
+  open_filex: ^4.3.2
+  path_provider: ^2.1.4
+  google_fonts: ^6.2.1
+  animate_do: ^3.3.4
+  shared_preferences: ^2.2.3
+  image_picker: ^1.1.2
+  mobile_scanner: ^5.2.3
+  share_plus: ^10.1.2
+  pdf: ^3.10.7
+  audioplayers: ^6.0.0
+  fl_chart: ^0.68.0
+  printing: ^5.12.0
+  csv: ^6.0.0
+  permission_handler: ^11.1.0
+  android_path_provider: ^0.3.1
+  math_expressions: ^2.1.0
+  qr_flutter: ^4.0.0
+  collection: ^1.17.0  # o la última versión
+  device_info_plus: ^12.2.0   # <- versión actual al momento
+  uuid: ^4.5.1
+  package_info_plus: ^8.0.0
+  url_launcher: ^6.2.4
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/logo.png
+    - assets/icon/app_icon.png
+    - assets/sounds/beep.mp3
+    - assets/sounds/error.mp3
+    - assets/sounds/caja.mp3
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon/app_icon.png"
